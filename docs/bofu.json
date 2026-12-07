@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "AI talent agents and job-search tools that help startup job seekers get hired",
   "you": "Clera",
-  "generated": "2026-11-30T19:26:57+00:00",
+  "generated": "2026-12-07T19:50:56+00:00",
   "state_updated": "2026-11-04T03:14:31+00:00",
   "repo": "nico497/Clera"
  },
@@ -40,15 +40,15 @@
  "sites": [
   {
    "name": "Clera",
-   "tracked": 23,
-   "considered": 23,
+   "tracked": 27,
+   "considered": 27,
    "own_pricing": "https://www.getclera.com/pricing",
    "hubs": []
   },
   {
    "name": "Jack & Jill",
-   "tracked": 630,
-   "considered": 104,
+   "tracked": 677,
+   "considered": 105,
    "own_pricing": "https://www.jackandjill.ai/pricing",
    "hubs": [
     "https://www.jackandjill.ai/customers",
@@ -57,8 +57,8 @@
   },
   {
    "name": "Wellfound",
-   "tracked": 85,
-   "considered": 85,
+   "tracked": 88,
+   "considered": 88,
    "own_pricing": "https://wellfound.com/recruit/pricing",
    "hubs": []
   },
@@ -71,8 +71,8 @@
   },
   {
    "name": "JobCopilot",
-   "tracked": 145,
-   "considered": 145,
+   "tracked": 147,
+   "considered": 147,
    "own_pricing": "https://jobcopilot.com/pricing/",
    "hubs": [
     "https://jobcopilot.com/reviews/"
@@ -80,8 +80,8 @@
   },
   {
    "name": "WonsultingAI",
-   "tracked": 404,
-   "considered": 259,
+   "tracked": 405,
+   "considered": 260,
    "own_pricing": "https://www.wonsulting.com/pricing",
    "hubs": []
   }
@@ -99,7 +99,7 @@
   "Simplify"
  ],
  "excluded": {
-  "templated pages": 670,
+  "templated pages": 716,
   "webinars, glossary, events and category pages": 1
  },
  "pages": [
