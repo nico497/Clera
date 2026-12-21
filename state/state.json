@@ -215,8 +215,8 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "b6211c668e6d5ce4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "62b4f69a76a91e2d",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "kind": "unknown",
    "event": "2026-11-26T00:00:00+00:00"
   },
@@ -1728,7 +1728,8 @@
    "cls": null,
    "baseline": true,
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/airops": {
    "site": "Jack & Jill",
@@ -1814,7 +1815,8 @@
    "cls": null,
    "baseline": true,
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/ambrook": {
    "site": "Jack & Jill",
@@ -2409,7 +2411,8 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/cerrion": {
    "site": "Jack & Jill",
@@ -2431,9 +2434,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-16T15:59:08+00:00",
-   "removed": "2026-11-23T18:22:52+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/chargedup": {
    "site": "Jack & Jill",
@@ -2850,9 +2851,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-09T16:31:44+00:00",
-   "removed": "2026-11-16T15:59:08+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/elyos-ai": {
    "site": "Jack & Jill",
@@ -2909,9 +2908,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-23T18:22:52+00:00",
-   "removed": "2026-11-30T19:26:10+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/engagetech-ltd": {
    "site": "Jack & Jill",
@@ -3138,7 +3135,8 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/founders-factory-ltd": {
    "site": "Jack & Jill",
@@ -3252,9 +3250,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-16T15:59:08+00:00",
-   "removed": "2026-11-23T18:22:52+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/goodley": {
    "site": "Jack & Jill",
@@ -3765,9 +3761,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-16T15:59:08+00:00",
-   "removed": "2026-11-23T18:22:52+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/lichenai": {
    "site": "Jack & Jill",
@@ -4301,9 +4295,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-16T15:59:08+00:00",
-   "removed": "2026-11-23T18:22:52+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/opal-security": {
    "site": "Jack & Jill",
@@ -4896,8 +4888,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/scorecard": {
    "site": "Jack & Jill",
@@ -5264,9 +5255,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-16T15:59:08+00:00",
-   "removed": "2026-11-23T18:22:52+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/storable": {
    "site": "Jack & Jill",
@@ -5756,7 +5745,8 @@
    "cls": null,
    "baseline": true,
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/warp-development": {
    "site": "Jack & Jill",
@@ -5802,9 +5792,7 @@
    "first_seen": "2026-11-04T03:14:31+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "companies",
-   "missing_since": "2026-11-09T16:31:44+00:00",
-   "removed": "2026-11-16T15:59:08+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/workyard": {
    "site": "Jack & Jill",
@@ -7100,7 +7088,8 @@
    "event": "2026-11-23T18:22:52+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
-   "fp_verified": true
+   "fp_verified": true,
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jobright.ai/h1b-jobs": {
    "site": "Jobright AI",
@@ -11687,7 +11676,7 @@
    "pub": "2026-12-03T11:10:00+00:00",
    "mod": "2026-12-02T16:24:14+00:00",
    "fp": "46dd389b611d8aaa",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "kind": "new",
    "event": "2026-12-03T11:10:00+00:00"
   },
@@ -13008,7 +12997,7 @@
    "pub": "2026-11-18T10:05:33+00:00",
    "mod": "2026-11-18T10:05:04+00:00",
    "fp": "7a540c6753ef421d",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "kind": "new",
    "event": "2026-11-18T10:05:33+00:00"
   },
@@ -15969,8 +15958,7 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-09T16:31:44+00:00",
-   "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/metric-robotics": {
    "site": "Jack & Jill",
@@ -17084,7 +17072,8 @@
    "kind": "new",
    "event": "2026-11-16T15:59:08+00:00",
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/nile-dispensary-and-weed-delivery": {
    "site": "Jack & Jill",
@@ -17123,7 +17112,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-16T15:59:08+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/plato": {
    "site": "Jack & Jill",
@@ -17515,7 +17505,7 @@
    "pub": null,
    "mod": null,
    "fp": "a243d30bfdcb8e46",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17533,8 +17523,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "4b4cd80befd6481a",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "bbefa761bd480f92",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17552,8 +17542,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "4b12333c86ece59e",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "c01dacf5792052cc",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17572,7 +17562,7 @@
    "pub": "2026-11-23T00:00:00+00:00",
    "mod": "2026-11-23T00:00:00+00:00",
    "fp": "a5b50f1224fdf44d",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17591,7 +17581,7 @@
    "pub": "2026-11-16T00:00:00+00:00",
    "mod": "2026-11-16T00:00:00+00:00",
    "fp": "0fd6035a4b535e12",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17610,7 +17600,7 @@
    "pub": "2026-10-28T00:00:00+00:00",
    "mod": "2026-10-28T00:00:00+00:00",
    "fp": "7ae2d60960bc83b5",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -17720,7 +17710,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/and-dine": {
    "site": "Jack & Jill",
@@ -17761,8 +17752,7 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "prog": "companies"
   },
   "jackandjill.ai/companies/andreessen-horowitz": {
    "site": "Jack & Jill",
@@ -17906,7 +17896,8 @@
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/first-concepts": {
    "site": "Jack & Jill",
@@ -18025,7 +18016,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/jack-and-jack": {
    "site": "Jack & Jill",
@@ -18038,7 +18030,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/kular": {
    "site": "Jack & Jill",
@@ -18051,7 +18044,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/loam-science": {
    "site": "Jack & Jill",
@@ -18207,7 +18201,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/saltmarsh-robotics": {
    "site": "Jack & Jill",
@@ -18220,7 +18215,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/sanctum": {
    "site": "Jack & Jill",
@@ -18261,7 +18257,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-23T18:22:52+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/secretsauce-labs": {
    "site": "Jack & Jill",
@@ -18371,7 +18368,7 @@
    "pub": null,
    "mod": null,
    "fp": "a92c749df41ba28f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18390,7 +18387,7 @@
    "pub": null,
    "mod": null,
    "fp": "89a959ecd31c2f11",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18409,7 +18406,7 @@
    "pub": "2026-11-17T10:38:54+00:00",
    "mod": "2026-11-27T09:31:21+00:00",
    "fp": "92d2cd1583aaf0a0",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18428,7 +18425,7 @@
    "pub": "2026-11-18T12:40:52+00:00",
    "mod": "2026-11-18T12:40:53+00:00",
    "fp": "e65c92e2892b6220",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18447,7 +18444,7 @@
    "pub": "2026-11-19T12:33:29+00:00",
    "mod": "2026-11-19T12:36:07+00:00",
    "fp": "a97286cb3d9f3e9f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18466,7 +18463,7 @@
    "pub": "2026-11-23T17:24:04+00:00",
    "mod": "2026-11-27T08:13:30+00:00",
    "fp": "28128b0f29d5a218",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18485,7 +18482,7 @@
    "pub": null,
    "mod": null,
    "fp": "5fb4a37993c0ab6b",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18504,7 +18501,7 @@
    "pub": null,
    "mod": null,
    "fp": "3676d19f70ef93bc",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18580,7 +18577,7 @@
    "pub": null,
    "mod": null,
    "fp": "71c0461abbd57215",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18599,7 +18596,7 @@
    "pub": "2026-11-30T00:00:00+00:00",
    "mod": "2026-11-30T00:00:00+00:00",
    "fp": "dbbb94fb4ce66b87",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -18913,7 +18910,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-11-30T19:26:10+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/levan-rohe": {
    "site": "Jack & Jill",
@@ -19114,7 +19112,8 @@
    "fp": "a1acf619ce5ce687",
    "dates_checked": "2026-12-15T02:01:45+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "read_error": "could not connect"
   },
   "getclera.com/worth": {
    "site": "Clera",
@@ -19130,8 +19129,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "7cc666c7d8821b2d",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "1ec0876aecebe12f",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19149,8 +19148,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "393f032106ab30be",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "fce04aa06d114b4a",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19168,8 +19167,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "820174cfe101901b",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "59cae914ff6650f5",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19187,8 +19186,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "252f291211e755a4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "2ca7458e8c0285c8",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19207,7 +19206,7 @@
    "pub": null,
    "mod": null,
    "fp": "e085ae6c2978ae04",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19235,7 +19234,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-07T19:49:59+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/aldine": {
    "site": "Jack & Jill",
@@ -19378,7 +19378,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-07T19:49:59+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/healthleap": {
    "site": "Jack & Jill",
@@ -19535,7 +19536,8 @@
    "kind": "new",
    "event": "2026-12-07T19:49:59+00:00",
    "prog": "companies",
-   "missing_since": "2026-12-15T02:01:45+00:00"
+   "missing_since": "2026-12-15T02:01:45+00:00",
+   "removed": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/modern-industrials": {
    "site": "Jack & Jill",
@@ -19652,7 +19654,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-07T19:49:59+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/socialbear": {
    "site": "Jack & Jill",
@@ -19691,7 +19694,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-07T19:49:59+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/spot": {
    "site": "Jack & Jill",
@@ -19825,7 +19829,7 @@
    "pub": null,
    "mod": "2026-12-04T00:00:00+00:00",
    "fp": "168bc83f9d28ff2f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19844,7 +19848,7 @@
    "pub": "2026-12-01T00:00:00+00:00",
    "mod": "2026-12-04T00:00:00+00:00",
    "fp": "300558137b1ef5c6",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19863,7 +19867,7 @@
    "pub": "2026-12-02T00:00:00+00:00",
    "mod": "2026-12-04T00:00:00+00:00",
    "fp": "c58ffd071481b76f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19882,7 +19886,7 @@
    "pub": "2026-12-04T07:57:15+00:00",
    "mod": "2026-12-04T08:52:11+00:00",
    "fp": "450223f5e24c0cf4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19901,7 +19905,7 @@
    "pub": "2026-12-04T08:52:44+00:00",
    "mod": "2026-12-04T08:52:45+00:00",
    "fp": "6aa35b8d25c6fb1c",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19920,7 +19924,7 @@
    "pub": "2026-12-02T15:21:45+00:00",
    "mod": "2026-12-02T13:43:58+00:00",
    "fp": "1bfc0ecd22840d45",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19939,7 +19943,7 @@
    "pub": null,
    "mod": null,
    "fp": "da39a3ee5e6b4b0d",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19958,7 +19962,7 @@
    "pub": null,
    "mod": null,
    "fp": "eac55ec4847c1ca8",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19977,7 +19981,7 @@
    "pub": null,
    "mod": null,
    "fp": "fdf8dc0e60033655",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -19996,7 +20000,7 @@
    "pub": null,
    "mod": null,
    "fp": "abd776044b13090e",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20015,7 +20019,7 @@
    "pub": null,
    "mod": null,
    "fp": "37b235e59711777f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20034,7 +20038,7 @@
    "pub": null,
    "mod": null,
    "fp": "c6dbd6b48b45b167",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20053,7 +20057,7 @@
    "pub": null,
    "mod": null,
    "fp": "cb7fd4daaf508728",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20072,7 +20076,7 @@
    "pub": null,
    "mod": null,
    "fp": "e1919de2b5420635",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20091,7 +20095,7 @@
    "pub": null,
    "mod": null,
    "fp": "343da584b4266891",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20110,7 +20114,7 @@
    "pub": null,
    "mod": null,
    "fp": "f90efd4c93093dbf",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20129,7 +20133,7 @@
    "pub": null,
    "mod": null,
    "fp": "96ff2747cefdad79",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20148,7 +20152,7 @@
    "pub": null,
    "mod": null,
    "fp": "4bc373651dc577e4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20167,7 +20171,7 @@
    "pub": null,
    "mod": null,
    "fp": "a5f7804c681ab78b",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20186,7 +20190,7 @@
    "pub": null,
    "mod": null,
    "fp": "3e257a65d55d5647",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20205,7 +20209,7 @@
    "pub": null,
    "mod": null,
    "fp": "7d6bcaf16e57e06f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20224,7 +20228,7 @@
    "pub": null,
    "mod": null,
    "fp": "87a54b783ba8cedd",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20243,7 +20247,7 @@
    "pub": null,
    "mod": null,
    "fp": "d51e7dbedf21f8a0",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20262,7 +20266,7 @@
    "pub": null,
    "mod": null,
    "fp": "2aef28f2ceba5af1",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20281,7 +20285,7 @@
    "pub": null,
    "mod": null,
    "fp": "bb0694d4fbb4dfcd",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20300,7 +20304,7 @@
    "pub": null,
    "mod": null,
    "fp": "c8b2863a3bd9f9d5",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20319,7 +20323,7 @@
    "pub": null,
    "mod": null,
    "fp": "c212a752b942a6ed",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20338,7 +20342,7 @@
    "pub": null,
    "mod": null,
    "fp": "2fb149ba711f0517",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20357,7 +20361,7 @@
    "pub": null,
    "mod": null,
    "fp": "a994f8e463d1f02f",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20376,7 +20380,7 @@
    "pub": null,
    "mod": null,
    "fp": "a766344756131291",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20395,7 +20399,7 @@
    "pub": null,
    "mod": null,
    "fp": "baacf804d45e8fd4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20414,7 +20418,7 @@
    "pub": null,
    "mod": null,
    "fp": "922f88e982238dc1",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20433,7 +20437,7 @@
    "pub": null,
    "mod": null,
    "fp": "0c8dacd5a2a76098",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20452,7 +20456,7 @@
    "pub": null,
    "mod": null,
    "fp": "44fdec7db82244b4",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20471,7 +20475,7 @@
    "pub": null,
    "mod": null,
    "fp": "c98ae23d007bd475",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20490,7 +20494,7 @@
    "pub": null,
    "mod": null,
    "fp": "1175ed819a77d867",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20509,7 +20513,7 @@
    "pub": null,
    "mod": null,
    "fp": "01a6551ffcdcd8ee",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20528,7 +20532,7 @@
    "pub": null,
    "mod": null,
    "fp": "193f549ecad3d058",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20547,7 +20551,7 @@
    "pub": null,
    "mod": null,
    "fp": "09a41808aa7d1629",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20566,7 +20570,7 @@
    "pub": null,
    "mod": null,
    "fp": "94f608539e2d4623",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20585,7 +20589,7 @@
    "pub": null,
    "mod": null,
    "fp": "87c105b8f31c62a2",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -20808,7 +20812,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-15T02:01:45+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/granit": {
    "site": "Jack & Jill",
@@ -21081,7 +21086,8 @@
    "baseline": false,
    "kind": "new",
    "event": "2026-12-15T02:01:45+00:00",
-   "prog": "companies"
+   "prog": "companies",
+   "missing_since": "2026-12-21T15:40:34+00:00"
   },
   "jackandjill.ai/companies/regent-solutions-uk-ltd": {
    "site": "Jack & Jill",
@@ -21293,7 +21299,7 @@
    "pub": "2026-12-08T15:27:58+00:00",
    "mod": "2026-12-08T15:27:59+00:00",
    "fp": "edef20e9559e758a",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -21312,7 +21318,7 @@
    "pub": "2026-12-10T09:57:52+00:00",
    "mod": "2026-12-10T09:59:33+00:00",
    "fp": "50037ea5bc630036",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -21330,8 +21336,1130 @@
    "prog": null,
    "pub": "2026-12-11T13:39:17+00:00",
    "mod": "2026-12-11T13:39:18+00:00",
-   "fp": "49baf05d6611cf71",
-   "dates_checked": "2026-12-15T02:01:45+00:00",
+   "fp": "03202b924eaa2e93",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "jackandjill.ai/docs/leapsome-ats-integration": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/docs/leapsome-ats-integration",
+   "title": "Jack & Jill: where remarkable people meet ambitious companies",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "e8b839d5f14fb874",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "jackandjill.ai/companies/allride": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/allride",
+   "title": "Allride",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/amplica-bio-inc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/amplica-bio-inc",
+   "title": "Amplica bio inc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/ankar-ai": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/ankar-ai",
+   "title": "Ankar ai",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/arcfront": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/arcfront",
+   "title": "Arcfront",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/ath": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/ath",
+   "title": "Ath",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/atomik-growth": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/atomik-growth",
+   "title": "Atomik growth",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/av-stumpfl": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/av-stumpfl",
+   "title": "Av stumpfl",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/bcg-platinion": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/bcg-platinion",
+   "title": "Bcg platinion",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/bidx": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/bidx",
+   "title": "Bidx",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/big-interview": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/big-interview",
+   "title": "Big interview",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/bungalow": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/bungalow",
+   "title": "Bungalow",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/cogna": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/cogna",
+   "title": "Cogna",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/corridor": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/corridor",
+   "title": "Corridor",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/doccla-uk-limited": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/doccla-uk-limited",
+   "title": "Doccla uk limited",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/drafted-labs-inc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/drafted-labs-inc",
+   "title": "Drafted labs inc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/dream": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/dream",
+   "title": "Dream",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/eleqtron-gmbh": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/eleqtron-gmbh",
+   "title": "Eleqtron gmbh",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/eragon": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/eragon",
+   "title": "Eragon",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/everything": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/everything",
+   "title": "Everything",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/falkin": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/falkin",
+   "title": "Falkin",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/fern": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/fern",
+   "title": "Fern",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/fuse-iberica-s-l": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/fuse-iberica-s-l",
+   "title": "Fuse iberica s l",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/gocanopy": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/gocanopy",
+   "title": "Gocanopy",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/haboo-money": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/haboo-money",
+   "title": "Haboo money",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/hi": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/hi",
+   "title": "Hi",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/huel": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/huel",
+   "title": "Huel",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/idealab-ai-inc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/idealab-ai-inc",
+   "title": "Idealab ai inc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/inploi": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/inploi",
+   "title": "Inploi",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/interface": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/interface",
+   "title": "Interface",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/joanie": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/joanie",
+   "title": "Joanie",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/kiki-club": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/kiki-club",
+   "title": "Kiki club",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/kin-health": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/kin-health",
+   "title": "Kin health",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/kuori": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/kuori",
+   "title": "Kuori",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/lato": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/lato",
+   "title": "Lato",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/mavlers": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/mavlers",
+   "title": "Mavlers",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/mitra-bio": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/mitra-bio",
+   "title": "Mitra bio",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/moongate": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/moongate",
+   "title": "Moongate",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/na-ecom": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/na-ecom",
+   "title": "Na ecom",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/new-age-partners": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/new-age-partners",
+   "title": "New age partners",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/next-plc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/next-plc",
+   "title": "Next plc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/nodus": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/nodus",
+   "title": "Nodus",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/normal-computing-corporation": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/normal-computing-corporation",
+   "title": "Normal computing corporation",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/nxmove": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/nxmove",
+   "title": "Nxmove",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/odin": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/odin",
+   "title": "Odin",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/orchestra": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/orchestra",
+   "title": "Orchestra",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/oxels": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/oxels",
+   "title": "Oxels",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/oyster-bay-venture-capital": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/oyster-bay-venture-capital",
+   "title": "Oyster bay venture capital",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/pendrake-technologies-ltd": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/pendrake-technologies-ltd",
+   "title": "Pendrake technologies ltd",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/pitch-self": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/pitch-self",
+   "title": "Pitch self",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/planhat": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/planhat",
+   "title": "Planhat",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/pledge-ventures-ltd": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/pledge-ventures-ltd",
+   "title": "Pledge ventures ltd",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/pleo": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/pleo",
+   "title": "Pleo",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/prism-inc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/prism-inc",
+   "title": "Prism inc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/prometheux": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/prometheux",
+   "title": "Prometheux",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/qoro-quantum-ltd": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/qoro-quantum-ltd",
+   "title": "Qoro quantum ltd",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/raindrop-technologies-holdings-ltd": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/raindrop-technologies-holdings-ltd",
+   "title": "Raindrop technologies holdings ltd",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/robust-brands-concept-global-and-robust-goods": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/robust-brands-concept-global-and-robust-goods",
+   "title": "Robust brands concept global and robust goods",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/sablefell-ltd": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/sablefell-ltd",
+   "title": "Sablefell ltd",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/safeworld": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/safeworld",
+   "title": "Safeworld",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/secondbody": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/secondbody",
+   "title": "Secondbody",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/silvertech-inc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/silvertech-inc",
+   "title": "Silvertech inc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/singu-group": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/singu-group",
+   "title": "Singu group",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/smalt": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/smalt",
+   "title": "Smalt",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/snf-ai": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/snf-ai",
+   "title": "Snf ai",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/spring": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/spring",
+   "title": "Spring",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/stakeholder-labs": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/stakeholder-labs",
+   "title": "Stakeholder labs",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/storm-studios": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/storm-studios",
+   "title": "Storm studios",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/stretchlab": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/stretchlab",
+   "title": "Stretchlab",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/stuart": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/stuart",
+   "title": "Stuart",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/sucasa-events": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/sucasa-events",
+   "title": "Sucasa events",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/sun-point-wellness-center": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/sun-point-wellness-center",
+   "title": "Sun point wellness center",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/synthpop": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/synthpop",
+   "title": "Synthpop",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/the-huddle-fc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/the-huddle-fc",
+   "title": "The huddle fc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/tokenize": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/tokenize",
+   "title": "Tokenize",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/totem": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/totem",
+   "title": "Totem",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/trigger": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/trigger",
+   "title": "Trigger",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/trueskies-aviation-group-llc": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/trueskies-aviation-group-llc",
+   "title": "Trueskies aviation group llc",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/vertical": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/vertical",
+   "title": "Vertical",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jackandjill.ai/companies/zettascale-computing-corp": {
+   "site": "Jack & Jill",
+   "url": "https://www.jackandjill.ai/companies/zettascale-computing-corp",
+   "title": "Zettascale computing corp",
+   "date": "2026-12-21T15:40:34+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": "companies"
+  },
+  "jobright.ai/ai-job-apply": {
+   "site": "Jobright AI",
+   "url": "https://jobright.ai/ai-job-apply",
+   "title": "AI Job Application Tool: Match, Tailor & Autofill | Jobright",
+   "date": "2026-12-17T00:00:00+00:00",
+   "lastmod": "2026-12-17T00:00:00+00:00",
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "f97ce4dd11e9795d",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "jobright.ai/resume-job-matcher": {
+   "site": "Jobright AI",
+   "url": "https://jobright.ai/resume-job-matcher",
+   "title": "Jobright: Your AI Job Search Copilot",
+   "date": "2026-12-17T00:00:00+00:00",
+   "lastmod": "2026-12-17T00:00:00+00:00",
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": null,
+   "pub": null,
+   "mod": null,
+   "fp": "33d3b922f829447f",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "jobcopilot.com/tell-about-yourself": {
+   "site": "JobCopilot",
+   "url": "https://jobcopilot.com/tell-about-yourself/",
+   "title": "How to Answer \"Tell Me About Yourself\" in a Job Interview",
+   "date": "2026-12-15T11:09:11+00:00",
+   "lastmod": "2026-12-15T11:09:11+00:00",
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": null,
+   "pub": "2026-12-15T11:09:10+00:00",
+   "mod": "2026-12-15T11:09:11+00:00",
+   "fp": "02f685aed48bbb61",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "jobcopilot.com/panel-interview-tips": {
+   "site": "JobCopilot",
+   "url": "https://jobcopilot.com/panel-interview-tips/",
+   "title": "Mastering a Panel Interview: Strategies for Multiple Interviewers",
+   "date": "2026-12-16T20:17:05+00:00",
+   "lastmod": "2026-12-16T20:17:05+00:00",
+   "first_seen": "2026-12-21T15:40:34+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:40:34+00:00",
+   "prog": null,
+   "pub": "2026-12-16T20:17:04+00:00",
+   "mod": "2026-12-16T20:17:05+00:00",
+   "fp": "492eec73062d0da8",
+   "dates_checked": "2026-12-21T15:40:34+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   }
@@ -21343,7 +22471,7 @@
   },
   "Jack & Jill": {
    "initialized": true,
-   "count": 523
+   "count": 597
   },
   "Wellfound": {
    "initialized": true,
@@ -21351,11 +22479,11 @@
   },
   "Jobright AI": {
    "initialized": true,
-   "count": 63
+   "count": 64
   },
   "JobCopilot": {
    "initialized": true,
-   "count": 150
+   "count": 152
   },
   "WonsultingAI": {
    "initialized": true,

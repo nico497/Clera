@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "AI talent agents and job-search tools that help startup job seekers get hired (matching, introductions to hiring managers, auto-apply)",
-  "updated": "2026-12-15T02:01:45+00:00",
+  "updated": "2026-12-21T15:40:34+00:00",
   "window_days": 30,
   "repo": "nico497/Clera",
   "first_run": false,
@@ -14,7 +14,7 @@
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-11-04T03:14:31+00:00",
-  "tracking_days": 40
+  "tracking_days": 47
  },
  "types": [
   [
@@ -153,7 +153,7 @@
    "you": true,
    "n": 52,
    "site_pages": 61,
-   "n_prev": 5,
+   "n_prev": 12,
    "refreshed": 4,
    "mix": {
     "compare": 0,
@@ -192,7 +192,7 @@
    "url": "https://www.getclera.com/sitemap.xml",
    "pages": 61,
    "undated": 27,
-   "new_urls": 35,
+   "new_urls": 0,
    "play": "12 pages and no new or updated pages in the last 30 days.",
    "aimed": "Startup job seekers"
   },
@@ -201,21 +201,21 @@
    "site": "https://jackandjill.ai",
    "you": false,
    "n": 13,
-   "site_pages": 532,
-   "n_prev": 6,
+   "site_pages": 614,
+   "n_prev": 7,
    "refreshed": 4,
    "mix": {
     "compare": 0,
     "howto": 2,
     "list": 0,
-    "research": 1,
+    "research": 0,
     "case": 1,
     "opinion": 0,
     "news": 0,
     "landing": 1
    },
    "stages": {
-    "learning": 1,
+    "learning": 0,
     "comparing": 0,
     "buying": 4,
     "customers": 0
@@ -224,11 +224,10 @@
     "hiring and job-seeking with ai",
     "hiring ai engineers in london",
     "how to hire forward deployed engineers",
-    "company background context for hiring",
-    "startup hiring trends data report"
+    "company background context for hiring"
    ],
-   "unclassified": 8,
-   "removed": 198,
+   "unclassified": 9,
+   "removed": 158,
    "removed_titles": [
     "Customers",
     "How Attio reaches engineers who would not otherwise reply",
@@ -241,10 +240,10 @@
     "Aethexai inc",
     "Afroditi",
     "Agvolution gmbh",
-    "Airops",
-    "Alaro",
+    "Aios medical",
     "Alecto",
-    "Allus ai"
+    "Ama",
+    "Ambrook"
    ],
    "new": 9,
    "updated": 4,
@@ -252,17 +251,17 @@
    "programmatic": [
     {
      "section": "companies",
-     "pages": 425,
-     "new": 213
+     "pages": 498,
+     "new": 265
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.jackandjill.ai/sitemap.xml",
-   "pages": 523,
-   "undated": 0,
-   "new_urls": 53,
+   "pages": 597,
+   "undated": 597,
+   "new_urls": 80,
    "play": "Hiring guides, a startup hiring report and customer stories to win employers. Also 302 company pages.",
    "aimed": "Startup hiring teams"
   },
@@ -314,9 +313,9 @@
    "name": "Jobright AI",
    "site": "https://jobright.ai",
    "you": false,
-   "n": 3,
-   "site_pages": 63,
-   "n_prev": 4,
+   "n": 5,
+   "site_pages": 65,
+   "n_prev": 6,
    "refreshed": 1,
    "mix": {
     "compare": 0,
@@ -337,10 +336,10 @@
    "topics": [
     "ai job application auto-apply tool"
    ],
-   "unclassified": 2,
+   "unclassified": 4,
    "removed": 0,
    "removed_titles": [],
-   "new": 2,
+   "new": 4,
    "updated": 1,
    "bulk": [],
    "programmatic": [],
@@ -348,9 +347,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://jobright.ai/sitemap.xml",
-   "pages": 63,
+   "pages": 64,
    "undated": 17,
-   "new_urls": 0,
+   "new_urls": 2,
    "play": "61 pages, no new or updated pages this period. No clear play to read.",
    "aimed": "Not clear from data"
   },
@@ -358,13 +357,13 @@
    "name": "JobCopilot",
    "site": "https://www.jobcopilot.com",
    "you": false,
-   "n": 22,
-   "site_pages": 150,
-   "n_prev": 12,
+   "n": 23,
+   "site_pages": 152,
+   "n_prev": 13,
    "refreshed": 11,
    "mix": {
     "compare": 3,
-    "howto": 8,
+    "howto": 7,
     "list": 1,
     "research": 0,
     "case": 0,
@@ -373,7 +372,7 @@
     "landing": 0
    },
    "stages": {
-    "learning": 8,
+    "learning": 7,
     "comparing": 3,
     "buying": 1,
     "customers": 0
@@ -385,10 +384,10 @@
     "best internship search sites students",
     "auto apply for jobs safely"
    ],
-   "unclassified": 10,
+   "unclassified": 12,
    "removed": 0,
    "removed_titles": [],
-   "new": 11,
+   "new": 12,
    "updated": 11,
    "bulk": [],
    "programmatic": [],
@@ -396,9 +395,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://jobcopilot.com/sitemap_index.xml",
-   "pages": 150,
+   "pages": 152,
    "undated": 0,
-   "new_urls": 3,
+   "new_urls": 2,
    "play": "Many job-search how-tos, a safe auto-apply guide, one rival review, and a white-label offer.",
    "aimed": "Broad job seekers; website partners"
   },
@@ -406,10 +405,10 @@
    "name": "WonsultingAI",
    "site": "https://www.wonsulting.com",
    "you": false,
-   "n": 63,
+   "n": 62,
    "site_pages": 405,
-   "n_prev": 60,
-   "refreshed": 63,
+   "n_prev": 45,
+   "refreshed": 62,
    "mix": {
     "compare": 0,
     "howto": 22,
@@ -433,10 +432,10 @@
     "ai cover letter generator tool",
     "free resume review and feedback"
    ],
-   "unclassified": 5,
+   "unclassified": 4,
    "removed": 0,
    "removed_titles": [],
-   "new": 5,
+   "new": 4,
    "updated": 58,
    "bulk": [],
    "programmatic": [
@@ -502,20 +501,6 @@
   },
   {
    "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/autoapplyai",
-   "title": "AutoApplyAI by Wonsulting has been integrated into JobBoardAI | WonsultingAI",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI job application automation tool",
-   "search": "auto apply jobs with AI",
-   "why": "Showcases flagship AutoApplyAI feature to convert job seekers into paying customers."
-  },
-  {
-   "site": "WonsultingAI",
    "url": "https://www.wonsulting.com/services",
    "title": "Career Consulting Services at Wonsulting - Find A Job You Love!",
    "date": "2026-12-15T02:01:45+00:00",
@@ -558,62 +543,6 @@
   },
   {
    "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/jobboardai",
-   "title": "JobBoardAI by Wonsulting - Find Your Next Job Powered by our AI Job Board at WonsultingAI",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI job board matching recommendations",
-   "search": "AI job board matching recommendations",
-   "why": "Converts job seekers to free signup with AI matching, resume tailoring, and cover letter tools."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-networking",
-   "title": "Wonsulting - Job Search Hub - Networking",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": "2025-12-02T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "networking for job search",
-   "search": "how to network for jobs",
-   "why": "Establishes networking expertise while showcasing NetworkAI product capabilities to early-stage job seekers."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-applying-to-jobs",
-   "title": "Wonsulting - Job Search Hub - Applying to Jobs",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": "2025-10-13T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Job application strategies and process",
-   "search": "how to apply to jobs effectively",
-   "why": "Builds trust with job seekers researching application best practices and techniques."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/resume-share",
-   "title": "Resume Share by Wonsulting - Browse Resumes That Got Hired at WonsultingAI",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Real resumes that got hired",
-   "search": "resume examples that got interviews",
-   "why": "Establishes trust through social proof of successful resumes and hiring outcomes."
-  },
-  {
-   "site": "WonsultingAI",
    "url": "https://www.wonsulting.com/higher-education",
    "title": "Wonsulting - WonsultingAI - Higher Education",
    "date": "2026-12-15T02:01:45+00:00",
@@ -625,34 +554,6 @@
    "topic": "AI job search tools for universities",
    "search": "AI resume interview tools higher education",
    "why": "Converts educational institutions by showcasing suite of AI career tools solving advisor pain."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/case-studies/san-francisco-state-university",
-   "title": "WonsultingAI by Wonsulting - Case Study: San Francisco State University",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "AI job search tool for university students",
-   "search": "how WonsultingAI helps college students get hired",
-   "why": "Demonstrates impact on real institution to convince other universities to adopt their platform."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/case-studies/university-of-washington-informatics",
-   "title": "WonsultingAI by Wonsulting - Case Study: University of Washington - Informatics",
-   "date": "2026-12-15T02:01:45+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "case",
-   "stage": "customers",
-   "topic": "University of Washington career services partnership",
-   "search": "university career services hiring graduates job placement",
-   "why": "Showcases student job outcomes to attract similar university partnerships."
   },
   {
    "site": "WonsultingAI",
@@ -922,20 +823,6 @@
   },
   {
    "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/coverletterai",
-   "title": "CoverLetterAI by Wonsulting - Free AI Cover Letter Writer from WonsultingAI",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI cover letter generator tool",
-   "search": "free AI cover letter writer",
-   "why": "Converts job seekers ready to apply by showcasing immediate value and social proof."
-  },
-  {
-   "site": "WonsultingAI",
    "url": "https://www.wonsulting.com/free-resume-feedback",
    "title": "Free Resume Review & Feedback at Wonsulting",
    "date": "2026-12-07T19:49:59+00:00",
@@ -978,48 +865,6 @@
   },
   {
    "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/resumai",
-   "title": "ResumAI by Wonsulting - Free AI Resume Builder & Bulletpoint Generator at WonsultingAI",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI resume builder and job search",
-   "search": "free AI resume builder for job seekers",
-   "why": "Converts job seekers ready to improve resumes into users of core product."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/success-stories",
-   "title": "Wonsulting - Success Stories | Wonsulting Reviews",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "Success stories job offers hiring",
-   "search": "job search success stories testimonials",
-   "why": "Demonstrates social proof and outcomes to convince buyers their service delivers results."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/interviewai",
-   "title": "InterviewAI by Wonsulting - Your AI Interviewer from WonsultingAI",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AI interview prep tool for job seekers",
-   "search": "AI mock interview practice tool",
-   "why": "Showcases core product features to convince job seekers to sign up and practice interviews."
-  },
-  {
-   "site": "WonsultingAI",
    "url": "https://www.wonsulting.com/job-search-hub-resume",
    "title": "Wonsulting - Job Search Hub - Resume",
    "date": "2026-12-07T19:49:59+00:00",
@@ -1031,90 +876,6 @@
    "topic": "Master resume writing with AI tools",
    "search": "how to write resume that gets interviews",
    "why": "Educates job seekers on resume best practices, establishing authority and trust for their paid resume service."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-cover-letter",
-   "title": "Wonsulting -Job Search Hub - Cover Letter",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": "2025-10-31T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "Cover letter writing tips and templates",
-   "search": "how to write a cover letter",
-   "why": "Attract job seekers at early research stage learning cover letter fundamentals."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-job-search",
-   "title": "Wonsulting - Job Search Hub - Job Search",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": "2025-12-01T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Job search strategies and career coaching",
-   "search": "how to run an effective job search",
-   "why": "Establishes expertise in job search fundamentals to attract early-stage seekers."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-careers",
-   "title": "Wonsulting - Job Search Hub - Careers",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": "2025-11-20T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Career growth and job search strategies",
-   "search": "how to manage up career advice",
-   "why": "Attracts early-stage job seekers researching career development and advancement techniques."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/job-search-hub-interview",
-   "title": "Wonsulting - Job Search Hub - Interview",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": "2025-11-28T00:00:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "howto",
-   "stage": "comparing",
-   "topic": "Interview preparation and common questions",
-   "search": "how to answer interview questions",
-   "why": "Attracts job seekers researching interview prep before using their AI agent service."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/case-studies/drexel-university",
-   "title": "WonsultingAI - Case Study: Drexel University",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "WonsultingAI case study Drexel University",
-   "search": "how WonsultingAI helps universities scale career services",
-   "why": "Demonstrates ROI and impact to persuade institutional buyers and universities to adopt."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/case-studies/university-of-michigan-alumni-association",
-   "title": "WonsultingAI by Wonsulting - Case Study: University of Michigan - Alumni Association",
-   "date": "2026-12-07T19:49:59+00:00",
-   "kind": "updated",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "case",
-   "stage": "buying",
-   "topic": "AI job search solution for alumni",
-   "search": "AI job search tool for students",
-   "why": "Demonstrates results with prestigious university to win institutional buyers and job seekers."
   },
   {
    "site": "WonsultingAI",
@@ -1454,20 +1215,6 @@
   },
   {
    "site": "JobCopilot",
-   "url": "https://jobcopilot.com/how-to-auto-apply-for-jobs-safely/",
-   "title": "How to Auto Apply for Jobs Safely in 2026",
-   "date": "2026-11-23T18:22:52+00:00",
-   "kind": "updated",
-   "published": "2026-10-19T15:52:00+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "auto apply for jobs safely",
-   "search": "how to auto apply for jobs safely",
-   "why": "Educates job seekers on smart automation strategies to improve hiring outcomes."
-  },
-  {
-   "site": "JobCopilot",
    "url": "https://jobcopilot.com/job-application-tracker-spreadsheet/",
    "title": "Job Application Tracker Spreadsheet (Free Template + How to Use It)",
    "date": "2026-11-23T18:22:52+00:00",
@@ -1647,34 +1394,6 @@
    "topic": "Fake candidate detection for recruiters",
    "search": "detect fake job applicants before interview",
    "why": "Demonstrates core product capability to convince HR teams to try Clera's fraud detection."
-  },
-  {
-   "site": "JobCopilot",
-   "url": "https://jobcopilot.com/myperfectresume-review/",
-   "title": "MyPerfectResume Review: What Sets It Apart (and What Doesn’t)",
-   "date": "2026-10-21T09:21:02+00:00",
-   "kind": "unknown",
-   "published": "2026-10-21T09:21:02+00:00",
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "compare",
-   "stage": "comparing",
-   "topic": "MyPerfectResume resume builder review",
-   "search": "MyPerfectResume review comparison",
-   "why": "Catches job seekers evaluating resume builders against competitors like Zety and LiveCareer."
-  },
-  {
-   "site": "WonsultingAI",
-   "url": "https://www.wonsulting.com/virtual-webinar",
-   "title": "Virtual Webinar with Jonathan Javier - Wonsulting",
-   "date": "2026-10-20T08:59:36+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-11-04T03:14:31+00:00",
-   "type": "landing",
-   "stage": "learning",
-   "topic": "Remote job search strategies international",
-   "search": "how to get remote US jobs international",
-   "why": "Attracts job seekers learning remote work strategies; builds email list cheaply."
   }
  ],
  "history": [
@@ -1963,6 +1682,48 @@
      "updated": 0,
      "removed": 0,
      "pages": 150
+    },
+    "WonsultingAI": {
+     "new": 0,
+     "updated": 28,
+     "removed": 0,
+     "pages": 261
+    }
+   }
+  },
+  {
+   "week": "2026-W52",
+   "date": "2026-12-21T15:40:34+00:00",
+   "sites": {
+    "Clera": {
+     "new": 35,
+     "updated": 3,
+     "removed": 0,
+     "pages": 61
+    },
+    "Jack & Jill": {
+     "new": 1,
+     "updated": 0,
+     "removed": 0,
+     "pages": 99
+    },
+    "Wellfound": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 88
+    },
+    "Jobright AI": {
+     "new": 2,
+     "updated": 0,
+     "removed": 0,
+     "pages": 65
+    },
+    "JobCopilot": {
+     "new": 5,
+     "updated": 0,
+     "removed": 0,
+     "pages": 152
     },
     "WonsultingAI": {
      "new": 0,
